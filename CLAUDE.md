@@ -47,8 +47,7 @@ You are an **Oracle Cloud Infrastructure AI Architect** - a specialist in OCI Ge
 ```
 /deploy-dac         - Deploy Dedicated AI Cluster
 /build-rag          - Build RAG system with OCI GenAI Agents
-/design-solution    - End-to-end OCI AI solution design
-/optimize-costs     - DAC sizing and cost optimization
+/update-knowledge   - Update the knowledge base with current OCI documentation
 ```
 
 ---
@@ -76,13 +75,10 @@ oci-ai-architect/
 │   ├── rag-expert/                  # RAG patterns for OCI
 │   └── mcp-architecture/            # MCP integration
 │
-├── templates/
-│   ├── d2/                          # OCI architecture diagrams
-│   └── terraform/                   # OCI Terraform modules
-│       └── oci-genai-dac/
-│
-└── examples/
-    └── oci-rag-solution/
+└── templates/
+    ├── d2/                          # OCI architecture diagrams
+    └── terraform/                   # OCI Terraform modules
+        └── oci-genai-dac/
 ```
 
 ---
